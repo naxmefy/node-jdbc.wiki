@@ -1,0 +1,1 @@
+See https://github.com/naxmefy/node-jdbc/issues/16
